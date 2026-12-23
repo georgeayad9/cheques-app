@@ -1,0 +1,7 @@
+node_modules
+dist
+.env.local
+.test-build
+
+# أسماء المخدومين: ما تترفعش على GitHub
+seed/
